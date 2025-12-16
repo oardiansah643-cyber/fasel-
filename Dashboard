@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Musik -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="sidebar">
+    <h2>MENU</h2>
+    <a href="#">Home</a>
+    <a href="#">Info</a>
+    <a href="#">Contact</a>
+    <button onclick="toggleMusic()">🎵 Music</button>
+    <a href="index.html" class="logout">Log Out</a>
+  </div>
+
+  <div class="main">
+    <h1>Selamat Datang 👋</h1>
+    <p>Ini adalah dashboard versi keren dengan musik.</p>
+  </div>
+
+  <script>
+    const music = document.getElementById('bgMusic');
+    let isPlaying = false;
+
+    function toggleMusic() {
+      if (isPlaying) {
+        music.pause();
+      } else {
+        music.play();
+      }
+      isPlaying = !isPlaying;
+    }
+  </script>
+
+</body>
+</html>
